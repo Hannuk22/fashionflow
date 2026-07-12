@@ -2,9 +2,9 @@ spring:
   application:
     name: fashionflow
   datasource:
-    url: jdbc:postgresql://aws-0-eu-west-1.pooler.supabase.com:5432/postgres
-    username: postgres.inrrwviuoiojeyidjxom
-    password: bQE1HKmGgUBAUN6Z
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
@@ -19,5 +19,5 @@ server:
   port: 8080
 
 jwt:
-  secret: fashionflow-dark-couture-secret-key-hannuk22
+  secret: ${JWT_SECRET}
   expiration: 86400000
